@@ -1,0 +1,63 @@
+# PySAAT 
+## # Installation
+### Quick installation of the required libraries using Anaconda Prompt.
+Download **pysaat-spec-file.txt** file for the installation. Open Anaconda Prompt and enter the following command.
+
+**conda create --name pysaat --file pysaat-spec-file.txt**
+
+This command will automatically create an environment named “pysaat” containing the necessary libraries. 
+
+### Run the pysaat.py code with Spyder
+“pysaat” environment must be chosen in Spyder before running the pysaat.py file. (Tools-Preferences-Python interpreter)
+Console must also be restarted. (Consoles- Restart kernel)
+
+## Working Directory
+A Working Directory (WD) must be defined.
+The WD should contain geospatial files (shape files for samples and segmentations) if the user prefers geospatial files during the import. The directory will also be the path to save all output files.
+
+## Import
+The raw data about the sample and segmentation(s) must be imported if the import has not been implemented before. It is sufficient to perform this process once. You do not need to import the data again when you run the toolbox again.
+A sample and the corresponding set of segmentations to be tested can be imported into the toolbox in two ways:
+1. With geospatial files (shape files of segmentations and sample)
+2. Postgresql/Postgis database (tables of segmentations and sample)
+
+### 1-To work with geospatial files, select "geospatial files" option.
+Select the sample file.
+Specify the number of segmentations and select segmentation files respectively. When the selection process is completed, the transfer process will automatically start.
+### 2-Select "geospatial databases" option to process with Postgresql/Postgis database.
+* Enter database connection information respectively. 
+* Enter the table name and geometry column name for the sample. 
+* Determine the number of segmentations and enter the table name and geometry column name for segmentations respectively. When the selection process is completed, the transfer process will automatically start.
+
+## Process
+Enter the total segmentation number to calculate the accuracies. You can calculate all accuracies with “Generate Report” button.
+
+## DATA SETS
+To download related datasets please click [here](https://github.com/pysaat/pysaat).
+### Data Set 1
+Data Set 1 includes synthetic sample and segmentation.
+### Sample Data Set 1.1
+Sample Data Set 1.1 indicates raw data needs import before any process.
+* Samples: samples.shp, samples.shx, samples.dbf, samples.prj
+* Segmentation 1: segmentation_1.shp, segmentation_1.shx, segmentation_1.dbf, segmentation_1.prj
+### Data Set 1.2 
+Data Set 1.2 indicates imported synthetic segmentation_1 data that can be processed directly. No need additional import.
+* Samples: sample.pkl, samples.pdf
+* Segmentation 1: intersect.pkl, segment.pkl, process_time.txt
+### Data Set 2
+Sample Data Set 2 includes sample and segmentations derived from UAV imagery data.
+* samples.rar : Includes shapefiles for samples
+* 100segments.rar : Includes shapefiles for Segmentation 1
+* 200segments.rar : Includes shapefiles for Segmentation 2
+* 300segments.rar : Includes shapefiles for Segmentation 3
+* 400segments.rar : Includes shapefiles for Segmentation 4
+* 500segments.rar : Includes shapefiles for Segmentation 5
+* 600segments.rar : Includes shapefiles for Segmentation 6
+
+
+
+
+
+
+
+
