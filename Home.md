@@ -31,10 +31,9 @@ Specify the number of segmentations and select segmentation files respectively. 
 * Enter the table name and geometry column name for the sample. 
 * Determine the number of segmentations and enter the table name and geometry column name for segmentations respectively. When the selection process is completed, the transfer process will automatically start.
 
-Figure 2 describes the directory and file structure that is obtained after an import process. 
-<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_2.png" width="550">
+Table 1 describes the directory and file structure that is obtained after an import process. 
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_2.png" width="650">
 
-Figure 2. Directory and file formation produced by the toolbox following an import process
 
 ## Process
 Enter the total segmentation number to calculate the accuracies. You can calculate all accuracies with “Generate Report” button.
