@@ -32,7 +32,7 @@ Specify the number of segmentations and select segmentation files respectively. 
 * Determine the number of segmentations and enter the table name and geometry column name for segmentations respectively. When the selection process is completed, the transfer process will automatically start.
 
 Table 1 describes the directory and file structure that is obtained after an import process. 
-<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_2.png" width="650">
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_2.png" width="750">
 
 
 ## Process
