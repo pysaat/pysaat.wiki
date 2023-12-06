@@ -62,10 +62,12 @@ Datasets 2 includes sample and segmentations derived from UAV imagery data.
 ## Tutorial
 
 ### 1. Create a Working Directory (WD) in Windows
+
 The content of the WD for Datasets 1
-<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_4.png" width="850">
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_4.png" width="550">
+
 The content of the WD for Datasets 2 
-<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_5.png" width="850">
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_5.png" width="650">
 
 
 
