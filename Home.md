@@ -14,7 +14,7 @@ Console must also be restarted. (Consoles- Restart kernel)
 ## Working Directory
 A Working Directory (WD) must be defined.
 The WD should contain geospatial files (shape files for samples and segmentations) if the user prefers geospatial files during the import. The directory will also be the path to save all output files.
-<img src="<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_1.png" width="750">
+<img src="<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_1.png" width="500">
 ![Figure 1. The structure of geospatial input files](https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_1.png)
 
 ## Import
