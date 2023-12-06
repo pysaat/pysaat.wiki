@@ -15,6 +15,8 @@ Console must also be restarted. (Consoles- Restart kernel)
 A Working Directory (WD) must be defined.
 The WD should contain geospatial files (shape files for samples and segmentations) if the user prefers geospatial files during the import. The directory will also be the path to save all output files.
 
+![Figure 1. The structure of geospatial input files](wiki_images/Figure_1.png)
+
 ## Import
 The raw data about the sample and segmentation(s) must be imported if the import has not been implemented before. It is sufficient to perform this process once. You do not need to import the data again when you run the toolbox again.
 A sample and the corresponding set of segmentations to be tested can be imported into the toolbox in two ways:
