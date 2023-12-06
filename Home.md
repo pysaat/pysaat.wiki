@@ -43,25 +43,21 @@ Table 2 describes all produced file types after a process is implemented.
 
 ## DATA SETS
 To download related datasets please click [here](https://github.com/pysaat/pysaat/tree/main/datasets).
-### Data Set 1
-Data Set 1 includes synthetic sample and segmentation.
-### Sample Data Set 1.1
-Sample Data Set 1.1 indicates raw data needs import before any process.
+### Datasets 1
+Datasets 1 includes synthetic sample and segmentation.
+
 * Samples: samples.shp, samples.shx, samples.dbf, samples.prj
 * Segmentation 1: segmentation_1.shp, segmentation_1.shx, segmentation_1.dbf, segmentation_1.prj
-### Data Set 1.2 
-Data Set 1.2 indicates imported synthetic segmentation_1 data that can be processed directly. No need additional import.
-* Samples: sample.pkl, samples.pdf
-* Segmentation 1: intersect.pkl, segment.pkl, process_time.txt
-### Data Set 2
-Sample Data Set 2 includes sample and segmentations derived from UAV imagery data.
+
+### Datasets 2
+Datasets 2 includes sample and segmentations derived from UAV imagery data.
 * samples.rar : Includes shapefiles for samples
-* 100segments.rar : Includes shapefiles for Segmentation 1
-* 200segments.rar : Includes shapefiles for Segmentation 2
-* 300segments.rar : Includes shapefiles for Segmentation 3
-* 400segments.rar : Includes shapefiles for Segmentation 4
-* 500segments.rar : Includes shapefiles for Segmentation 5
-* 600segments.rar : Includes shapefiles for Segmentation 6
+* segmentation_1.rar : Includes shapefiles for Segmentation 1 (produced with multi-resolution method using Scale 100)
+* segmentation_2.rar : Includes shapefiles for Segmentation 2 (produced with multi-resolution method using Scale 200)
+* segmentation_3.rar : Includes shapefiles for Segmentation 3 (produced with multi-resolution method using Scale 300)
+* segmentation_4.rar : Includes shapefiles for Segmentation 4 (produced with multi-resolution method using Scale 400)
+* segmentation_5.rar : Includes shapefiles for Segmentation 5 (produced with multi-resolution method using Scale 500)
+* segmentation_6.rar : Includes shapefiles for Segmentation 6 (produced with multi-resolution method using Scale 600)
 
 
 
