@@ -37,6 +37,8 @@ Table 1 describes the directory and file structure that is obtained after an imp
 
 ## Process
 Enter the total segmentation number to calculate the accuracies. You can calculate all accuracies with “Generate Report” button.
+Table 2 describes all produced file types after a process is implemented.
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_3.png" width="850">
 
 ## DATA SETS
 To download related datasets please click [here](https://github.com/pysaat/pysaat/tree/main/datasets).
