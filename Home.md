@@ -33,7 +33,7 @@ Specify the number of segmentations and select segmentation files respectively. 
 Enter the total segmentation number to calculate the accuracies. You can calculate all accuracies with “Generate Report” button.
 
 ## DATA SETS
-To download related datasets please click [here](https://github.com/pysaat/pysaat/datasets/).
+To download related datasets please click [here](https://github.com/pysaat/pysaat/tree/main/datasets).
 ### Data Set 1
 Data Set 1 includes synthetic sample and segmentation.
 ### Sample Data Set 1.1
