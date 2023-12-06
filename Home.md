@@ -41,7 +41,7 @@ Enter the total segmentation number to calculate the accuracies. You can calcula
 Table 2 describes all produced file types after a process is implemented.
 <img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_3.png" width="850">
 
-## DATA SETS
+## Datasets
 To download related datasets please click [here](https://github.com/pysaat/pysaat/tree/main/datasets).
 ### Datasets 1
 Datasets 1 includes synthetic sample and segmentation.
@@ -59,8 +59,13 @@ Datasets 2 includes sample and segmentations derived from UAV imagery data.
 * segmentation_5.rar : Includes shapefiles for Segmentation 5 (produced with multi-resolution method using Scale 500)
 * segmentation_6.rar : Includes shapefiles for Segmentation 6 (produced with multi-resolution method using Scale 600)
 
+## Tutorial
 
-
+1. Create a Working Directory (WD) in Windows
+> The content of the WD for Datasets 1
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_4.png" width="850">
+> The content of the WD for Datasets 2 
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_5.png" width="850">
 
 
 
