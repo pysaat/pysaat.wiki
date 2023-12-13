@@ -83,7 +83,9 @@ The import process may take some time. The message box will notify you when the 
 
 ### 4. Import database tables in the second Tab of the toolbox
 
-If your sample and segmentation data set is already in the PostgreSQL/PostGIS database, you can optionally import it from the database. If you imported your dataset from the files as explained in step 3, please skip this step.
+If your sample and segmentation data set is already in the PostgreSQL/PostGIS database, you can optionally import it from the database. Please note that it is sufficient to carry out the import process once. 
+
+If you imported your dataset from the files as explained in step 3, please skip this step. 
 
 <img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_8.png" width="1020">
 
