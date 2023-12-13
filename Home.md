@@ -73,9 +73,13 @@ The content of the WD for Datasets 2:
 
 ### 2. Browse your Working Directory (WD) in the first Tab of the toolbox
 
-<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_6.png" width="820">
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_6.png" width="1020">
 
+### 3. Import shape files in the second Tab of the toolbox
 
+The import process may take some time. The message box will notify you when the process is completed. It is sufficient to carry out the import process once. You can skip this step if you've done it before. 
+
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_7.png" width="820">
 
 
 
