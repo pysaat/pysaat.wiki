@@ -75,13 +75,13 @@ The content of the WD for Datasets 2:
 
 <img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_6.png" width="1020">
 
-### 3. Import shape files in the second Tab of the toolbox
+### 3. Import shape files in the second tab of the toolbox
 
 The import process may take some time. The message box will notify you when the process is completed. It is sufficient to carry out the import process once. You can skip this step if you've done it before. 
 
 <img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_7.png" width="1020">
 
-### 4. Import database tables in the second Tab of the toolbox
+### 4. Import database tables in the second tab of the toolbox
 
 If your sample and segmentation data set is already in the PostgreSQL/PostGIS database, you can optionally import it from the database. Please note that it is sufficient to carry out the import process once. 
 
@@ -89,3 +89,8 @@ If you imported your dataset from the files as explained in step 3, please skip 
 
 <img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_8.png" width="1020">
 
+### 5. Process the criteria and indexes in the third tab of the toolbox
+
+Calculate the criteria and indexes in the third tab. You can repeat the process by changing the ratios. However, since the files will be updated every time it runs, the results of the last run parameters will be in WD. 
+
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_9.png" width="1020">
