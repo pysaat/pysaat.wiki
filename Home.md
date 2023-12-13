@@ -99,4 +99,4 @@ Calculate the criteria and indexes in the third tab. You can repeat the process 
 
 You can plot the intersection of any sample with a segment to visually evaluate the results. The results will be printed as a pdf file in the selected segmentation folder.
 
-<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_10.png" width="820">
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_10.png" width="520">
