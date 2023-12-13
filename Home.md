@@ -79,7 +79,7 @@ The content of the WD for Datasets 2:
 
 The import process may take some time. The message box will notify you when the process is completed. It is sufficient to carry out the import process once. You can skip this step if you've done it before. 
 
-<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_7.png" width="820">
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_7.png" width="1020">
 
 
 
