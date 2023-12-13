@@ -94,3 +94,9 @@ If you imported your dataset from the files as explained in step 3, please skip 
 Calculate the criteria and indexes in the third tab. You can repeat the process by changing the ratios. However, since the files will be updated every time it runs, the results of the last run parameters will be in WD. 
 
 <img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_9.png" width="1020">
+
+### 6. Plot samples and segments
+
+You can plot the intersection of any sample with a segment to visually evaluate the results. The results will be printed as a pdf file in the selected segmentation folder.
+
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_10.png" width="820">
