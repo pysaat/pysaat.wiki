@@ -71,6 +71,10 @@ The content of the WD for Datasets 2:
  
 <img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_5.png" width="550">
 
+### 2. Browse your Working Directory (WD) in the first Tab of the toolbox
+
+<img src="https://github.com/pysaat/pysaat/blob/main/wiki_images/Figure_6.png" width="420">
+
 
 
 
